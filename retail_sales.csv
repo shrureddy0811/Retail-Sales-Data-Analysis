@@ -1,0 +1,126 @@
+Order_ID,Customer_Name,Product,Category,Quantity,Price,Order_Date,City
+ORD0001,Aarav Sharma,Mobile,Electronics,4,17083.91,2026-02-22,Hyderabad
+ORD0002,Rohan Mehta,Speaker,Accessories,1,2266.39,2026-04-22,Kolkata
+ORD0003,Dev Shah,Keyboard,Accessories,4,1269.03,2026-10-07,mumbai
+ORD0004,Isha Desai,Tablet,Electronics,5,23717.64,2026-01-04,Ahmedabad
+ORD0005,  Pooja Singh  ,Headphones,Accessories,5,1401.31,2026-06-22,Chennai
+ORD0006,Rohan Mehta,Mobile,Electronics,2,17621.56,2026-06-26,Kolkata
+ORD0007,,Smartwatch,Electronics,8,5598.84,2026-07-13,Mumbai
+ORD0008,Aditi More,Mobile,Electronics,6,18486.31,2026-02-05,Hyderabad
+ORD0009,Isha Desai,Laptop,Electronics,2,48967.65,2026-02-21,Hyderabad
+ORD0010,Rahul Verma,Tablet,Electronics,6,20587.25,2026-07-01,Ahmedabad
+ORD0011,Rahul Verma,Keyboard,Accessories,3,1221.01,2026-05-06,pune
+ORD0012,Sahil Khan,Headphones,Accessories,5,1676.54,2026-11-24,Kolkata
+ORD0013,Isha Desai,Speaker,Accessories,1,,2026-01-17,Chennai
+ORD0014,Karan Malhotra,Monitor,Electronics,2,10410.58,2026-10-18,Hyderabad
+ORD0015,Aditya Rao,Monitor,Electronics,7,12040.93,2026-11-26,Ahmedabad
+ORD0016,Vikram Shah,Printer,Electronics,3,8111.19,2026-10-15,Hyderabad
+ORD0017,Rahul Verma,Speaker,Accessories,7,2449.1,2026-03-12,Kolkata
+ORD0018,Meera Reddy,Speaker,Accessories,1,2723.61,2026-03-20,Pune
+ORD0019,  Pooja Singh  ,Headphones,Accessories,7,1475.93,2026-08-28,Pune
+ORD0020,Rahul Verma,Speaker,Accessories,2,2624.94,2026-10-02,Mumbai
+ORD0021,Arjun Joshi,Mouse,Accessories,5,597.39,2026-08-21,Pune
+ORD0022,Rahul Verma,Laptop,Electronics,2,49118.13,2026-06-02,Delhi
+ORD0023,Tara Menon,Speaker,Accessories,3,2455.65,2026-03-24,Bengaluru
+ORD0024,,Speaker,Accessories,6,2518.73,2026-02-27,Mumbai
+ORD0025,Kavya Nair,Monitor,Electronics,1,10482.91,2026-10-18,Bengaluru
+ORD0026,Rohan Mehta,Mobile,Electronics,2,20072.82,2026-09-30,Ahmedabad
+ORD0027,Vikram Shah,Headphones,Accessories,3,1437.47,2026-11-07,Ahmedabad
+ORD0028,Aditya Rao,Tablet,Electronics,5,21731.12,2026-12-10,Bengaluru
+ORD0029,Sahil Khan,Monitor,Electronics,2,10499.93,2026-02-02,Ahmedabad
+ORD0030,Aarav Sharma,Monitor,Electronics,4,9917.4,2026-11-20,Bengaluru
+ORD0031,Isha Desai,Laptop,Electronics,1,49010.39,2026-02-06,Pune
+ORD0032,Isha Desai,Speaker,Accessories,8,2367.83,2026-03-09,Hyderabad
+ORD0033,Nikhil Jain,Smartwatch,Electronics,4,5899.39,2026-07-28,Ahmedabad
+ORD0034,Ananya Iyer,Keyboard,Accessories,7,1173.53,2026-07-30,Pune
+ORD0035,Priya Patel,Printer,Electronics,1,8402.9,2026-06-23,Pune
+ORD0036,Isha Desai,Mobile,Electronics,4,18323.69,2026-03-13,Bengaluru
+ORD0037,  Sneha Kulkarni  ,Tablet,Electronics,8,21009.06,2026-02-08,Hyderabad
+ORD0038,Aditi More,Printer,Electronics,1,8869.51,2026-10-04,Pune
+ORD0039,Rohan Mehta,Laptop,Electronics,3,44523.5,2026-09-04,Bengaluru
+ORD0040,Karan Malhotra,Keyboard,Accessories,3,1180.05,2026-07-19,Mumbai
+ORD0041,Sahil Khan,Mouse,Accessories,7,631.95,2026-10-12,Hyderabad
+ORD0042,Vikram Shah,Printer,Electronics,5,8057.1,2026-01-30,Bengaluru
+ORD0043,Aditi More,Smartwatch,Electronics,6,5019.17,2026-10-27,Mumbai
+ORD0044,Dev Shah,Printer,Electronics,1,9446.66,2026-02-11,Delhi
+ORD0045,Rohan Mehta,Headphones,Accessories,4,1483.25,2026-10-19,Pune
+ORD0046,Nikhil Jain,Keyboard,Accessories,2,,2026-10-26,Mumbai
+ORD0047,Dev Shah,Smartwatch,Electronics,5,5197.15,2026-06-10,Chennai
+ORD0048,Rahul Verma,Keyboard,Accessories,3,1257.33,2026-06-03,Kolkata
+ORD0049,Arjun Joshi,Printer,Electronics,1,8506.99,2026-10-16,Pune
+ORD0050,Rohan Mehta,Mobile,Electronics,5,16724.53,2026-06-28,Bengaluru
+ORD0051,Isha Desai,Mobile,Electronics,5,16824.68,2026-10-06,Chennai
+ORD0052,Tara Menon,Mouse,Accessories,5,662.99,2026-02-23,Mumbai
+ORD0053,Rahul Verma,Headphones,Accessories,2,1595.0,2026-03-21,Pune
+ORD0054,Kavya Nair,Mouse,Accessories,6,566.87,2026-11-21,Bengaluru
+ORD0055,Dev Shah,Mouse,Accessories,5,659.5,2026-01-27,Ahmedabad
+ORD0056,Pooja Singh,Mobile,Electronics,1,16214.04,2026-03-08,Hyderabad
+ORD0057,Sneha Kulkarni,Mouse,Accessories,7,614.04,2026-02-27,Ahmedabad
+ORD0058,,Mobile,Electronics,6,18506.74,2026-03-17,Mumbai
+ORD0059,Vikram Shah,Tablet,Electronics,5,21564.91,2026-01-21,Mumbai
+ORD0060,Aditya Rao,Monitor,Electronics,2,10755.9,2026-10-14,Bengaluru
+ORD0061,Tara Menon,Tablet,Electronics,4,23984.69,2026-04-01,Delhi
+ORD0062,  Aarav Sharma  ,Tablet,Electronics,6,23586.75,2026-07-30,Delhi
+ORD0063,Rahul Verma,Keyboard,Accessories,2,1180.99,2026-01-20,Delhi
+ORD0064,Isha Desai,Printer,Electronics,8,8303.86,2026-04-27,Bengaluru
+ORD0065,Aarav Sharma,Keyboard,Accessories,7,1166.66,2026-02-05,Bengaluru
+ORD0066,Neha Gupta,Mouse,Accessories,6,663.98,2026-03-01,Kolkata
+ORD0067,Sneha Kulkarni,Mouse,Accessories,1,554.31,2026-08-11,Hyderabad
+ORD0068,Arjun Joshi,Monitor,Electronics,2,10832.17,2026-10-23,Kolkata
+ORD0069,Rahul Verma,Keyboard,Accessories,7,1080.45,2026-10-03,Mumbai
+ORD0070,Neha Gupta,Keyboard,Accessories,2,1330.5,2026-06-19,Kolkata
+ORD0071,Arjun Joshi,Smartwatch,Electronics,5,5563.62,2026-12-08,Pune
+ORD0072,Arjun Joshi,Tablet,Electronics,5,22483.36,2026-04-09,Kolkata
+ORD0073,Karan Malhotra,Tablet,Electronics,5,21765.4,2026-01-01,Delhi
+ORD0074,Kavya Nair,Mouse,Accessories,7,643.72,2026-11-07,Bengaluru
+ORD0075,Sahil Khan,Monitor,Electronics,8,11535.02,2026-09-19,Ahmedabad
+ORD0076,Sneha Kulkarni,Printer,Electronics,5,8613.9,2026-11-21,Pune
+ORD0077,Arjun Joshi,Smartwatch,Electronics,4,5764.08,2026-04-26,pune
+ORD0078,Vikram Shah,Keyboard,Accessories,1,1144.64,2026-09-01,Mumbai
+ORD0079,Rohan Mehta,Smartwatch,Electronics,7,6022.23,2026-10-22,Ahmedabad
+ORD0080,Karan Malhotra,Keyboard,Accessories,7,1144.41,2026-12-02,Ahmedabad
+ORD0081,Ananya Iyer,Laptop,Electronics,4,42241.28,2026-09-23,Kolkata
+ORD0082,Priya Patel,Printer,Electronics,2,8503.58,2026-08-26,Bengaluru
+ORD0083,Aditi More,Speaker,Accessories,8,2586.96,2026-09-16,Chennai
+ORD0084,  Aditi More  ,Tablet,Electronics,3,23399.29,2026-09-01,Ahmedabad
+ORD0085,Rahul Verma,Printer,Electronics,5,9082.07,2026-09-24,Bengaluru
+ORD0086,Isha Desai,Printer,Electronics,8,7794.89,2026-05-27,Hyderabad
+ORD0087,Rahul Verma,Keyboard,Accessories,6,1315.76,2026-02-11,Chennai
+ORD0088,Vikram Shah,Headphones,Accessories,7,,2026-04-20,Bengaluru
+ORD0089,Pooja Singh,Mobile,Electronics,6,18348.74,2026-08-01,Kolkata
+ORD0090,Aditya Rao,Laptop,Electronics,7,49457.9,2026-10-27,Kolkata
+ORD0091,,Laptop,Electronics,8,40558.37,2026-06-30,Kolkata
+ORD0092,Karan Malhotra,Mouse,Accessories,4,604.45,2026-05-20,Kolkata
+ORD0093,Meera Reddy,Tablet,Electronics,7,21426.87,2026-12-14,Mumbai
+ORD0094,Sneha Kulkarni,Tablet,Electronics,3,24546.69,2026-10-01,Ahmedabad
+ORD0095,Karan Malhotra,Laptop,Electronics,2,46863.22,2026-03-11,mumbai
+ORD0096,Sneha Kulkarni,Printer,Electronics,5,8358.92,2026-04-19,Mumbai
+ORD0097,Arjun Joshi,Printer,Electronics,7,8170.34,2026-08-04,Chennai
+ORD0098,Rohan Mehta,Mouse,Accessories,1,638.87,2026-01-27,Ahmedabad
+ORD0099,Isha Desai,Monitor,Electronics,1,11725.24,2026-05-07,Pune
+ORD0100,Aarav Sharma,Keyboard,Accessories,4,1113.32,2026-12-09,Delhi
+ORD0101,  Nikhil Jain  ,Mobile,Electronics,8,18969.88,2026-07-08,Bengaluru
+ORD0102,Tara Menon,Headphones,Accessories,3,1668.36,2026-02-25,Pune
+ORD0103,Aarav Sharma,Smartwatch,Electronics,7,5429.95,2026-04-12,Hyderabad
+ORD0104,Nikhil Jain,Mobile,Electronics,2,18960.88,2026-06-04,Bengaluru
+ORD0105,Ananya Iyer,Smartwatch,Electronics,6,5594.62,2026-12-05,Mumbai
+ORD0106,Rohan Mehta,Monitor,Electronics,1,11955.97,2026-09-08,Chennai
+ORD0107,Pooja Singh,Mobile,Electronics,8,19000.94,2026-08-11,Chennai
+ORD0108,Dev Shah,Headphones,Accessories,8,1503.41,2026-10-31,Hyderabad
+ORD0109,Arjun Joshi,Mouse,Accessories,2,,2026-08-19,Bengaluru
+ORD0110,Sahil Khan,Keyboard,Accessories,6,1087.58,2026-06-16,Kolkata
+ORD0111,Meera Reddy,Headphones,Accessories,6,1613.28,2026-06-24,Bengaluru
+ORD0112,Tara Menon,Mouse,Accessories,1,608.19,2026-04-08,Hyderabad
+ORD0113,,Mobile,Electronics,8,18398.5,2026-05-04,Kolkata
+ORD0114,Meera Reddy,Printer,Electronics,1,7824.01,2026-04-24,Ahmedabad
+ORD0115,Isha Desai,Tablet,Electronics,6,22090.58,2026-09-29,Hyderabad
+ORD0116,Pooja Singh,Monitor,Electronics,6,11600.91,2026-05-19,Chennai
+ORD0117,Rahul Verma,Mouse,Accessories,2,635.21,2026-06-11,Bengaluru
+ORD0118,Aditi More,Mobile,Electronics,4,17056.88,2026-09-05,Delhi
+ORD0119,Nikhil Jain,Mouse,Accessories,2,649.91,2026-06-01,Hyderabad
+ORD0120,Neha Gupta,Keyboard,Accessories,5,1083.74,2026-10-01,Delhi
+ORD0008,Aditi More,Mobile,Electronics,6,18486.31,2026-02-05,Hyderabad
+ORD0026,Rohan Mehta,Mobile,Electronics,2,20072.82,2026-09-30,Ahmedabad
+ORD0049,Arjun Joshi,Printer,Electronics,1,8506.99,2026-10-16,Pune
+ORD0073,Karan Malhotra,Tablet,Electronics,5,21765.4,2026-01-01,Delhi
+ORD0104,Nikhil Jain,Mobile,Electronics,2,18960.88,2026-06-04,Bengaluru
